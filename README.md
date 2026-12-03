@@ -2,7 +2,8 @@
 <p align="center"><b>FullStack Senior · Arquitecto de Soluciones Cloud · Líder Técnico</b></p>
 <p align="center">
   <a href="https://luanvader.github.io">🌐 Portafolio</a> ·
-  <a href="mailto:luan.dlacruzp@gmail.com">✉ luan.dlacruzp@gmail.com</a>
+  <a href="mailto:luan.dlacruzp@gmail.com">✉ luan.dlacruzp@gmail.com</a> ·
+  <a href="https://www.linkedin.com/in/luandevnle">💼 LinkedIn</a>
 </p>
 
 ---
